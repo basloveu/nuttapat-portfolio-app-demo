@@ -1,0 +1,1 @@
+import{P as e}from"./ProjectPage-DpzKJs_e.js";import{h as o,o as r}from"./index-BjuFLVhl.js";import"./projects-VgsTxBki.js";const _={__name:"GenAiView",setup(t){return(a,c)=>(r(),o(e,{"category-key":"genai"}))}};export{_ as default};

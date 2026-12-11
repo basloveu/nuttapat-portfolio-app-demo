@@ -1,0 +1,1 @@
+import{P as e}from"./ProjectPage-DpzKJs_e.js";import{h as t,o}from"./index-BjuFLVhl.js";import"./projects-VgsTxBki.js";const m={__name:"TestView",setup(r){return(a,c)=>(o(),t(e,{"category-key":"test"}))}};export{m as default};

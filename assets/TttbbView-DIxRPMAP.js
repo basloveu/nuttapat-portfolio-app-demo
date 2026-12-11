@@ -1,0 +1,1 @@
+import{P as t}from"./ProjectPage-DpzKJs_e.js";import{h as e,o}from"./index-BjuFLVhl.js";import"./projects-VgsTxBki.js";const m={__name:"TttbbView",setup(r){return(a,c)=>(o(),e(t,{"category-key":"tttbb"}))}};export{m as default};
